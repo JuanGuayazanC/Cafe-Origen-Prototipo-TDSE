@@ -1,6 +1,6 @@
 # Prototipo Café Origen: cambios de pedido a productores
 
-> ⚠️ Estado: ***EN DESARROLLO*** Versión académica
+> ⚠️ Estado: ***FINALIZADO*** Versión académica
 
 Prototipo del Café Origen: gestión de cambios de pedido entre compradores y productores de café.
 
@@ -221,7 +221,7 @@ No está desplegado: el servidor solo escucha en `127.0.0.1`.
 
 ## Estado y limitaciones conocidas
 
-Estado: prototipo entregado el 2026-11-27, en el semestre 2026-2.
+Estado: finalizado; prototipo entregado el 2026-11-27, en el semestre 2026-2. No se mantiene.
 
 | Limitación | Por qué importa | Cómo se resolvería |
 |---|---|---|
