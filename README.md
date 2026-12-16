@@ -241,3 +241,7 @@ Decanatura Ingeniería de Sistemas (ISIS)
 Ingeniería de Sistemas  
 Escuela Colombiana de Ingeniería Julio Garavito  
 2026-2  
+
+## Estadísticas del repositorio
+
+![Tamaño del código](https://img.shields.io/github/languages/code-size/JuanGuayazanC/Cafe-Origen-Prototipo-TDSE?style=flat-square&label=tama%C3%B1o%20del%20c%C3%B3digo)
