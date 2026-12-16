@@ -221,8 +221,6 @@ No está desplegado: el servidor solo escucha en `127.0.0.1`.
 
 ## Estado y limitaciones conocidas
 
-Estado: finalizado; prototipo entregado el 2026-11-27, en el semestre 2026-2. No se mantiene.
-
 | Limitación | Por qué importa | Cómo se resolvería |
 |---|---|---|
 | Sin autenticación | Cualquiera con acceso a la máquina podría responder por un productor | La puerta de enlace con autenticación del diseño de despliegue |
