@@ -234,10 +234,10 @@ El código, las pruebas y la primera versión de este README se generaron con Cl
 ## Autor
 
 CÉSAR RENÉ BELTRÁN SOTELO  
-* [JUAN SEBASTIÁN GUAYAZÁN CLAVIJO](https://github.com/JuanGuayazanC)
+* [JUAN SEBASTIÁN GUAYAZÁN CLAVIJO](https://github.com/JuanGuayazanC)  
 
-Transformación Digital y Soluciones Empresariales (TDSE-201)  
-Decanatura Ingeniería de Sistemas (ISIS)  
+Transformación Digital y Soluciones Empresariales (TDSE-2 LEC y TDSE-201 LAB)  
+Decanatura de Ingeniería de Sistemas (ISIS) → Centro de Estudios en Gestión y Arquitectura de Datos, Tecnología y Ciberseguridad  
 Ingeniería de Sistemas  
 Escuela Colombiana de Ingeniería Julio Garavito  
 2026-2  
